@@ -171,3 +171,5 @@ until then, expect renumbering.
 ## Licence
 
 Code under MIT. Advisories and schemas under CC-BY-4.0. See [LICENSE](LICENSE).
+
+Support this project: [ko-fi.com/madebynodev](https://ko-fi.com/madebynodev)
